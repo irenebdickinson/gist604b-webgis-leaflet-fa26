@@ -2,7 +2,7 @@
 
 **Student:** Irene Dickinson
 **Course:** GIST 604B – Open Source GIS
-**Module:** [Module # – WebGIS & Full-Stack Orchestration]
+**Module:** 6-  WebGIS & Full-Stack Orchestration
 **University of Arizona**
 
 ## Project Description
