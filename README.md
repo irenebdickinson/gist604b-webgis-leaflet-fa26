@@ -1,4 +1,4 @@
-# [California Areas of Interest – Interactive Web Map"]
+# California Areas of Interest – Interactive Web Map
 
 **Student:** Irene Dickinson
 **Course:** GIST 604B – Open Source GIS
